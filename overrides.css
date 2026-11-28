@@ -651,3 +651,241 @@ nav a {
     margin-left: 0;
   }
 }
+
+
+/* PIIPCA · Identidad editorial y familia de iniciativas, noviembre 2026. */
+.brand-program {
+  display: block;
+  margin-top: 5px;
+  color: var(--blue);
+  font: 700 11px/1.2 "DM Mono", monospace;
+  letter-spacing: 0.17em;
+}
+
+.hero .eyebrow {
+  max-width: none;
+  font-size: clamp(6rem, 12vw, 12rem);
+  line-height: .85;
+  letter-spacing: -.075em;
+}
+
+.hero-expansion {
+  position: relative;
+  z-index: 1;
+  margin: clamp(16px, 2.1vw, 34px) 0 0;
+  max-width: 760px;
+  color: #f2eee6;
+  font: 500 clamp(1.05rem, 1.6vw, 1.7rem)/1.4 Manrope, Arial, sans-serif;
+  letter-spacing: .005em;
+}
+
+.hero .hero-grid {
+  align-items: end;
+  margin-top: clamp(20px, 2.8vw, 50px);
+}
+
+.hero h1 {
+  margin-top: 0;
+  font-size: clamp(2.9rem, 4.3vw, 5.2rem);
+  line-height: 1.08;
+  letter-spacing: -.048em;
+}
+
+.hero h1 em {
+  font-style: normal;
+}
+
+.hero-bottom p:first-child {
+  letter-spacing: .06em;
+}
+
+.initiatives {
+  min-height: calc(100vh - 86px);
+  padding: var(--section-y) var(--content-pad) clamp(64px, 6vw, 112px);
+  background: var(--cream);
+}
+
+.initiatives-heading {
+  display: grid;
+  grid-template-columns: minmax(170px, .23fr) minmax(0, .77fr);
+  gap: clamp(28px, 5vw, 90px);
+  align-items: start;
+  margin-bottom: clamp(38px, 5vw, 80px);
+}
+
+.initiatives-intro {
+  max-width: 1050px;
+}
+
+.initiatives h2 {
+  margin: 0;
+  font: 500 var(--display-internal)/1.07 Georgia, "Times New Roman", serif;
+  letter-spacing: -.045em;
+}
+
+.initiatives h2 em {
+  color: var(--blue);
+  font-style: normal;
+}
+
+.initiatives-intro > p {
+  max-width: 790px;
+  margin: clamp(24px, 2.2vw, 36px) 0 0;
+  font-size: var(--reading);
+  line-height: 1.69;
+}
+
+.initiative-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(14px, 1.5vw, 24px);
+}
+
+.initiative-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 385px;
+  padding: clamp(28px, 3.3vw, 52px);
+  border: 1px solid var(--line);
+  background: #f0f1f5;
+}
+
+.initiative-card:first-child {
+  background: var(--navy);
+  color: #fff;
+  border-color: var(--navy);
+}
+
+.initiative-card:nth-child(4) {
+  background: #efeae0;
+}
+
+.initiative-meta {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 20px;
+  font: 500 11px/1.4 "DM Mono", monospace;
+  letter-spacing: .035em;
+  text-transform: uppercase;
+}
+
+.initiative-state {
+  opacity: .67;
+}
+
+.initiative-card h3 {
+  max-width: 640px;
+  margin: clamp(35px, 4vw, 65px) 0 18px;
+  font-size: clamp(2.05rem, 2.65vw, 3.15rem);
+  line-height: 1.08;
+  font-weight: 500;
+  letter-spacing: -.035em;
+}
+
+.initiative-card h3 em {
+  color: var(--blue);
+  font-style: normal;
+}
+
+.initiative-card:first-child h3 em {
+  color: var(--gold);
+}
+
+.initiative-card > p:not(.initiative-foot) {
+  max-width: 720px;
+  margin: 0 0 32px;
+  font-size: clamp(.95rem, 1vw, 1.09rem);
+  line-height: 1.68;
+}
+
+.initiative-foot {
+  margin: auto 0 0;
+  padding-top: 18px;
+  border-top: 1px solid currentColor;
+  opacity: .72;
+  font: 500 11px/1.6 "DM Mono", monospace;
+  letter-spacing: .02em;
+}
+
+.initiatives-footer {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 25px 55px;
+  align-items: center;
+  margin-top: clamp(28px, 3.4vw, 54px);
+}
+
+.initiatives-footer > p {
+  max-width: 750px;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.7;
+  color: #505570;
+}
+
+.initiative-links {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.initiative-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 26px;
+  padding: 13px 17px;
+  border: 1px solid var(--navy);
+  color: var(--navy);
+  background: transparent;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.initiative-links a:hover,
+.initiative-links a:focus-visible {
+  background: var(--navy);
+  color: white;
+}
+
+.tab-link:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 4px;
+}
+
+@media (max-width: 1100px) {
+  .hero .eyebrow { font-size: clamp(6rem, 12vw, 9rem); }
+  .hero .hero-grid { grid-template-columns: minmax(0, 1fr) minmax(270px, .58fr); }
+  .initiatives-heading { grid-template-columns: minmax(140px, .2fr) minmax(0, .8fr); }
+  .initiative-card { min-height: 370px; }
+  .initiatives-footer { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 720px) {
+  .brand-program { margin-top: 3px; font-size: 9px; }
+  .hero .eyebrow { font-size: clamp(4.2rem, 21vw, 7rem); }
+  .hero-expansion { margin-top: 20px; font-size: clamp(.95rem, 4vw, 1.12rem); }
+  .hero .hero-grid { display: grid; grid-template-columns: 1fr; gap: 25px; margin-top: 34px; }
+  .hero h1 { font-size: clamp(2.25rem, 9vw, 3.4rem); line-height: 1.1; }
+  .hero-note { max-width: 100%; }
+  .hero-bottom { font-size: 9px; gap: 10px; }
+  .hero-bottom p:first-child { max-width: 115px; line-height: 1.45; }
+  .initiatives { min-height: calc(100svh - 104px); padding: 48px var(--content-pad) 65px; }
+  .initiatives-heading { grid-template-columns: 1fr; gap: 24px; margin-bottom: 37px; }
+  .initiatives h2 { font-size: var(--display-internal); }
+  .initiatives-intro > p { margin-top: 22px; }
+  .initiative-grid { grid-template-columns: 1fr; gap: 15px; }
+  .initiative-card { min-height: 0; padding: 30px 25px; }
+  .initiative-card h3 { margin: 38px 0 20px; font-size: clamp(2rem, 9vw, 2.7rem); }
+  .initiative-card > p:not(.initiative-foot) { margin-bottom: 30px; }
+  .initiatives-footer { margin-top: 28px; gap: 18px; }
+  .initiative-links { flex-direction: column; }
+  .initiative-links a { width: 100%; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
